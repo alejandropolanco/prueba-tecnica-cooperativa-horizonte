@@ -1,0 +1,19 @@
+{
+  "name": "prueba-tecnica-movimientos",
+  "version": "1.0.0",
+  "description": "Validación de movimientos y cálculo de saldos",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "csv-parse": "^7.0.3"
+  }
+}

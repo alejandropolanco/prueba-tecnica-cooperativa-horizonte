@@ -1,0 +1,249 @@
+{
+  "total_movimientos_leidos": 170,
+  "total_movimientos_validos": 116,
+  "rechazados_por_motivo": {
+    "DUPLICADO": 10,
+    "ASOCIADO_INVALIDO": 4,
+    "TIPO_INVALIDO": 3,
+    "VALOR_INVALIDO": 7,
+    "FECHA_INVALIDA": 7,
+    "SALDO_INSUFICIENTE": 23
+  },
+  "saldo_total": 8015000,
+  "top3_asociados": [
+    {
+      "id_asociado": "A0330",
+      "saldo": 1090000
+    },
+    {
+      "id_asociado": "A0322",
+      "saldo": 690000
+    },
+    {
+      "id_asociado": "A0091",
+      "saldo": 630000
+    }
+  ],
+  "asociados_saldo_negativo": [
+    "A0011",
+    "A0420"
+  ],
+  "movimientos_rechazados": [
+    {
+      "id_mov": "M00104",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00148",
+      "motivo": "FECHA_INVALIDA"
+    },
+    {
+      "id_mov": "M00149",
+      "motivo": "FECHA_INVALIDA"
+    },
+    {
+      "id_mov": "M00150",
+      "motivo": "ASOCIADO_INVALIDO"
+    },
+    {
+      "id_mov": "M00078",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00038",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00151",
+      "motivo": "VALOR_INVALIDO"
+    },
+    {
+      "id_mov": "M00139",
+      "motivo": "VALOR_INVALIDO"
+    },
+    {
+      "id_mov": "M00004",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00152",
+      "motivo": "FECHA_INVALIDA"
+    },
+    {
+      "id_mov": "M00065",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00024",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00127",
+      "motivo": "ASOCIADO_INVALIDO"
+    },
+    {
+      "id_mov": "M00129",
+      "motivo": "TIPO_INVALIDO"
+    },
+    {
+      "id_mov": "M00080",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00142",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00140",
+      "motivo": "VALOR_INVALIDO"
+    },
+    {
+      "id_mov": "M00135",
+      "motivo": "VALOR_INVALIDO"
+    },
+    {
+      "id_mov": "M00131",
+      "motivo": "FECHA_INVALIDA"
+    },
+    {
+      "id_mov": "M00071",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00137",
+      "motivo": "VALOR_INVALIDO"
+    },
+    {
+      "id_mov": "M00003",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00143",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00138",
+      "motivo": "VALOR_INVALIDO"
+    },
+    {
+      "id_mov": "M00136",
+      "motivo": "VALOR_INVALIDO"
+    },
+    {
+      "id_mov": "M00028",
+      "motivo": "DUPLICADO"
+    },
+    {
+      "id_mov": "M00002",
+      "motivo": "DUPLICADO"
+    },
+    {
+      "id_mov": "M00066",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00071",
+      "motivo": "DUPLICADO"
+    },
+    {
+      "id_mov": "M00034",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00039",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00128",
+      "motivo": "ASOCIADO_INVALIDO"
+    },
+    {
+      "id_mov": "M00125",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00005",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00142",
+      "motivo": "DUPLICADO"
+    },
+    {
+      "id_mov": "M00155",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00123",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00092",
+      "motivo": "DUPLICADO"
+    },
+    {
+      "id_mov": "M00110",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00132",
+      "motivo": "FECHA_INVALIDA"
+    },
+    {
+      "id_mov": "M00130",
+      "motivo": "TIPO_INVALIDO"
+    },
+    {
+      "id_mov": "M00134",
+      "motivo": "FECHA_INVALIDA"
+    },
+    {
+      "id_mov": "M00033",
+      "motivo": "DUPLICADO"
+    },
+    {
+      "id_mov": "M00010",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00109",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00159",
+      "motivo": "TIPO_INVALIDO"
+    },
+    {
+      "id_mov": "M00060",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00133",
+      "motivo": "FECHA_INVALIDA"
+    },
+    {
+      "id_mov": "M00144",
+      "motivo": "DUPLICADO"
+    },
+    {
+      "id_mov": "M00141",
+      "motivo": "ASOCIADO_INVALIDO"
+    },
+    {
+      "id_mov": "M00151",
+      "motivo": "DUPLICADO"
+    },
+    {
+      "id_mov": "M00152",
+      "motivo": "DUPLICADO"
+    },
+    {
+      "id_mov": "M00067",
+      "motivo": "SALDO_INSUFICIENTE"
+    },
+    {
+      "id_mov": "M00006",
+      "motivo": "DUPLICADO"
+    }
+  ]
+}
